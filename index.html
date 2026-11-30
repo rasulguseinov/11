@@ -1,0 +1,136 @@
+
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#090b16">
+<title>Гусейнов Расул — Graphic Designer</title>
+<meta name="description" content="Гусейнов Расул — графический дизайнер. Визитки, логотипы и обработка фотографий.">
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{
+ min-height:100vh;
+ display:flex;
+ align-items:center;
+ justify-content:center;
+ padding:25px;
+ font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;
+ color:#fff;
+ background:
+ radial-gradient(ellipse at 15% 15%,#353b83 0,transparent 42%),
+ radial-gradient(ellipse at 85% 85%,#542d76 0,transparent 40%),
+ linear-gradient(135deg,#080b16,#11152b 55%,#090a13);
+ overflow-x:hidden;
+}
+.glow{
+ position:fixed;width:300px;height:300px;
+ border-radius:50%;filter:blur(100px);
+ opacity:.35;pointer-events:none;
+}
+.glow.one{background:#6575ff;top:-100px;right:-80px}
+.glow.two{background:#bd65ff;bottom:-120px;left:-100px}
+.card{
+ position:relative;width:100%;max-width:440px;
+ padding:38px 28px;border-radius:30px;
+ background:rgba(255,255,255,.075);
+ border:1px solid rgba(255,255,255,.19);
+ box-shadow:0 25px 80px rgba(0,0,0,.4);
+ backdrop-filter:blur(28px);
+ -webkit-backdrop-filter:blur(28px);
+ text-align:center;
+ overflow:hidden;
+}
+.card:before{
+ content:"";position:absolute;inset:0;
+ background:linear-gradient(130deg,rgba(255,255,255,.13),transparent 40%);
+ pointer-events:none;
+}
+.avatar{
+ width:92px;height:92px;margin:0 auto 22px;
+ display:flex;align-items:center;justify-content:center;
+ border-radius:28px;
+ font-size:35px;font-weight:700;
+ background:linear-gradient(135deg,#8295ff,#bd79e8);
+ box-shadow:0 10px 35px #697aff55;
+}
+.tag{
+ display:inline-block;padding:8px 14px;
+ border:1px solid #ffffff26;border-radius:30px;
+ color:#c6caff;font-size:11px;letter-spacing:2px;
+ margin-bottom:16px;
+}
+h1{font-size:30px;font-weight:650;letter-spacing:-1px}
+.subtitle{margin-top:9px;color:#b8c0db;font-size:14px}
+.line{
+ height:1px;background:linear-gradient(90deg,transparent,#ffffff35,transparent);
+ margin:27px 0;
+}
+.section-title{
+ text-align:left;font-size:12px;
+ color:#9da9d1;letter-spacing:2px;
+ margin-bottom:14px;
+}
+.services{display:grid;gap:11px;text-align:left}
+.service{
+ padding:15px 16px;border-radius:17px;
+ background:rgba(255,255,255,.065);
+ border:1px solid rgba(255,255,255,.09);
+ display:flex;align-items:center;gap:13px;
+}
+.service-icon{font-size:22px}
+.service strong{font-size:14px;font-weight:550}
+.service small{display:block;color:#aab1ca;font-size:11px;margin-top:4px}
+.contact{
+ display:block;margin-top:27px;padding:17px;
+ border-radius:17px;text-decoration:none;
+ color:white;font-weight:650;
+ background:linear-gradient(110deg,#637dff,#9a63e8);
+ box-shadow:0 10px 30px #697aff35;
+ transition:.25s;
+}
+.contact:hover{transform:translateY(-3px);filter:brightness(1.12)}
+.note{margin-top:20px;color:#777f9e;font-size:11px}
+footer{margin-top:25px;color:#777f9e;font-size:11px}
+</style>
+</head>
+<body>
+<div class="glow one"></div>
+<div class="glow two"></div>
+
+<main class="card">
+ <div class="avatar">RG</div>
+ <div class="tag">PERSONAL PORTFOLIO</div>
+ <h1>Гусейнов Расул</h1>
+ <p class="subtitle">Графический дизайнер</p>
+
+ <div class="line"></div>
+
+ <div class="section-title">МОИ УСЛУГИ</div>
+ <div class="services">
+  <div class="service">
+   <span class="service-icon">✦</span>
+   <div><strong>Дизайн визиток</strong><small>Стильные и запоминающиеся визитки</small></div>
+  </div>
+  <div class="service">
+   <span class="service-icon">◈</span>
+   <div><strong>Разработка логотипов</strong><small>Уникальный визуальный образ бренда</small></div>
+  </div>
+  <div class="service">
+   <span class="service-icon">◉</span>
+   <div><strong>Обработка фотографий</strong><small>Ретушь и профессиональная обработка</small></div>
+  </div>
+ </div>
+
+ <a class="contact" href="https://t.me/Rasul_guseinov1" target="_blank" rel="noopener">
+  Связаться в Telegram ↗
+ </a>
+
+ <p class="note">Открыт к новым проектам и сотрудничеству</p>
+ <footer>© <span id="year"></span> GUSEINOV RASUL</footer>
+</main>
+<script>
+document.getElementById("year").textContent=new Date().getFullYear();
+</script>
+</body>
+</html>
